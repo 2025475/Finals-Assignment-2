@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b3bd8c;
+            color: #003366;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3d5a80;
+        }
+        h1, h2 {
+            color: #003366;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+        .section {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex: 1;
+        }
+        ul, ol {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        th, td {
+            border: 1px solid #003366;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #e6f2ff;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+        }
+        iframe {
+            max-width: 100%;
+            height: auto;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #3d5a80;
+            border-top: 1px solid #3d5a80;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Texas</h1>
+        <p>The Lone Star State: Vast landscapes, cowboy culture, and innovation.</p>
+    </header>
+    <div class="container">
+        <section class="section">
+            <h2>Tourist Spots</h2>
+            <p>Texas has diverse attractions from deserts to cities.</p>
+            <ul>
+                <li><strong>Alamo</strong>: Historic mission in San Antonio.</li>
+                <li><strong>Big Bend National Park</strong>: Stunning desert vistas.</li>
+                <li><strong>Sixth Floor Museum</strong>: JFK assassination site in Dallas.</li>
+            </ul>
+            <img src="pic/texas.jpg" alt="Texas Landscape">
+        </section>
+        <div class="row">
+            <section class="section">
+                <h2>Culture and Foods</h2>
+                <p>Texan culture revolves around barbecue and rodeos.</p>
+                <table>
+                    <tr><th>Food</th><th>Description</th></tr>
+                    <tr><td>Barbecue Brisket</td><td>Smoky, tender Texas-style BBQ.</td></tr>
+                    <tr><td>Chili</td><td>Spicy stew with beans and meat.</td></tr>
+                    <tr><td>Pecan Pie</td><td>Sweet, nutty dessert.</td></tr>
+                </table>
+                <p>More on Texas at <a href="https://www.visittexas.com/" target="_blank">Visit Texas</a>.</p>
+            </section>
+            <section class="section">
+                <h2>Technology and Health</h2>
+                <p>Texas leads in energy and medical tech.</p>
+                <ol>
+                    <li><strong>Tech Cities</strong>: Austin's tech scene and Houston's energy.</li>
+                    <li><strong>Health</strong>: Texas Medical Center for research.</li>
+                </ol>
+               <iframe width="560" height="415" src="https://www.youtube.com/embed/GFvQN5FJvU0?si=yG52Cp05XqkfsrUN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 Discover Texas. All rights reserved.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Interactive US Map</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f7f9fc;
+            color: #1b3956;
+            margin: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 15px;
+            color: #1b3956;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 3px solid #1b3956;
+            border-radius: 8px;
+        }
+        area:hover {
+            cursor: pointer;
+        }
+        p {
+            font-size: 1.1em;
+            margin-top: 10px;
+            color: #3d5a80;
+        }
+    </style>
+</head>
+<body>
+    <h1>Explore the United States</h1>
+    <img src="pic/map.png" alt="Colored Map of United States" usemap="#us-map" />
+
+    <map name="us-map">
+
+        <!-- Wasing -->
+        <area shape="poly" coords="193,59,193,99,204,116,221,125,235,126,255,126,264,127,272,127,283,127,298,77,226,58,226,69,229,84,216,94,210,72" href="washington.html" alt="Washington" title="Washington" />
+
+        <!-- California -->
+        <area shape="poly" coords="153,186,208,204,194,260,220,303,260,365,265,377,254,389,253,400,213,398,207,375,167,345,155,305,147,286,157,284,170,268,145,261,144,233,147,205" href="califronia.html" alt="California" title="California" />
+
+        <!-- Texas -->
+        <area shape="poly" coords="395,453,457,457,464,363,509,367,509,410,524,416,545,425,588,431,610,434,608,461,618,485,614,509,595,505,591,522,569,528,554,528,554,543,539,550,550,582,528,578,511,543,490,505,457,496,445,517,427,500,419,479" href="texas.html" alt="Texas" title="Texas" />
+
+        <!-- Florida -->
+        <area shape="poly" coords="727,486,733,478,768,477,774,482,819,480,824,486,834,477,845,514,856,531,866,559,863,578,861,585,851,574,848,574,838,563,833,550,821,527,818,512,808,501,790,490,777,499,767,499,758,486,743,492" href="florida.html" alt="Florida" title="Florida" />
+
+        <!-- New York -->
+        <area shape="poly" coords="874,189,885,169,909,161,917,189,923,206,924,232,924,244,906,236,898,227,870,232,833,240,831,236,844,221,838,214,855,210,872,206" href="newyork.html" alt="New York" title="New York" />
+    </map>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>California</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b3bd8c;
+            color: #003366;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3d5a80;
+            
+        }
+        h1, h2 {
+            color: #003366;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+        .section {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex: 1;
+        }
+        ul, ol {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        th, td {
+            border: 1px solid #003366;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #e6f2ff;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+        }
+        iframe {
+            max-width: 100%;
+            height: auto;
+        }
+         footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #3d5a80;
+            border-top: 1px solid #3d5a80;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to California</h1>
+        <p>The Golden State: Hollywood, beaches, and innovation.</p>
+    </header>
+    <div class="container">
+        <section class="section">
+            <h2>Tourist Spots</h2>
+            <p>From mountains to oceans, California dazzles.</p>
+            <ul>
+                <li><strong>Hollywood</strong>: Movie magic and the Walk of Fame.</li>
+                <li><strong>Yosemite National Park</strong>: Breathtaking waterfalls and hikes.</li>
+                <li><strong>Golden Gate Bridge</strong>: Iconic red bridge in San Francisco.</li>
+            </ul>
+            <img src="pic/cali.jpg" alt="Golden Gate Bridge">
+        </section>
+        <div class="row">
+            <section class="section">
+                <h2>Culture and Foods</h2>
+                <p>Diverse cultures influence California's cuisine.</p>
+                <table>
+                    <tr><th>Food</th><th>Description</th></tr>
+                    <tr><td>Avocado Toast</td><td>Trendy, healthy breakfast staple.</td></tr>
+                    <tr><td>In-N-Out Burger</td><td>Classic fast food with fresh ingredients.</td></tr>
+                    <tr><td>Sushi Rolls</td><td>Fresh seafood from coastal areas.</td></tr>
+                </table>
+                <p>Discover more at <a href="https://www.visitcalifornia.com/" target="_blank">Visit California</a>.</p>
+            </section>
+            <section class="section">
+                <h2>Technology and Health</h2>
+                <p>Silicon Valley drives global tech and wellness trends.</p>
+                <ol>
+                    <li><strong>Tech Giants</strong>: Home to Apple, Google, and startups.</li>
+                    <li><strong>Health</strong>: Focus on fitness and biotech in LA and SF.</li>
+                </ol>
+                <iframe width="560" height="415" src="https://www.youtube.com/embed/9LUimbXkFCM?si=XP86HSweDV-RWuOh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </section>
+        </div>
+    </div>
+     <footer>
+        &copy; 2024 Discover Florida. All rights reserved.
+    </footer>
+</body>
+</html>

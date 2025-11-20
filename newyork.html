@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>New York State</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #b3bd8c;
+            margin: 0;
+            padding: 20px;
+            color: #1b3956;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3d5a80;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #0b2545;
+        }
+        .content {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 25px;
+        }
+        section {
+            background-color: #e2ebf0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px rgba(27, 57, 86, 0.15);
+            flex: 1;
+        }
+        h2 {
+            color: #0b2545;
+            border-bottom: 1px solid #3d5a80;
+            padding-bottom: 5px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #3d5a80;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #9cc4e4;
+            color: #0b2545;
+        }
+        a {
+            color: #0074d9;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        iframe {
+            max-width: 100%;
+            height: auto;
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #3d5a80;
+            border-top: 1px solid #3d5a80;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Discover New York</h1>
+        <p>The Empire State: Culture, history, and iconic sites.</p>
+    </header>
+    <div class="content">
+        <section>
+            <h2>Top Tourist Attractions</h2>
+            <ul>
+                <li><strong>Statue of Liberty:</strong> Symbol of freedom located on Liberty Island.</li>
+                <li><strong>Times Square:</strong> The bustling heart of Manhattan, known for bright lights and entertainment.</li>
+                <li><strong>Central Park:</strong> Vast green space in NYC for recreation and relaxation.</li>
+            </ul>
+            <img src="pic/newyork.jpg" alt="Times Square at night" />
+        </section>
+
+        <div class="row">
+            <section>
+                <h2>Culture and Cuisine</h2>
+                <p>New York is known for diverse cultural influences and vibrant food scenes.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dish</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>New York-Style Pizza</td>
+                            <td>Thin crust pizza that's foldable and widely popular.</td>
+                        </tr>
+                        <tr>
+                            <td>Bagels with Lox</td>
+                            <td>Chewy bagels topped with smoked salmon and cream cheese.</td>
+                        </tr>
+                        <tr>
+                            <td>Hot Dogs</td>
+                            <td>Classic street food from iconic NYC vendors.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>For more info, visit <a href="https://www.nycgo.com/" target="_blank" rel="noopener">NYC Official Guide</a>.</p>
+            </section>
+
+            <section>
+                <h2>Technology and Health Innovations</h2>
+                <p>New York is a tech hub and a center for health research.</p>
+                <ul>
+                    <li><strong>Silicon Alley:</strong> NYC's technology district with many startups.</li>
+                    <li><strong>Mount Sinai Health System:</strong> Leading hospital conducting cutting-edge research.</li>
+                </ul>
+                    <iframe width="560" height="415" src="https://www.youtube.com/embed/JkW7LW1bPZs?si=rmO0AThf5Y7o-r-A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 Discover New York. All rights reserved.
+    </footer>
+</body>
+</html>

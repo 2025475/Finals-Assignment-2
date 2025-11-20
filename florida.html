@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florida</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b3bd8c;
+            color: #003366;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3d5a80;
+        }
+        h1, h2 {
+            color: #003366;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+        .section {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex: 1;
+        }
+        ul, ol {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        th, td {
+            border: 1px solid #003366;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #e6f2ff;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+        }
+        iframe {
+            max-width: 100%;
+            height: auto;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #3d5a80;
+            border-top: 1px solid #3d5a80;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Florida</h1>
+        <p>The Sunshine State: Beaches, theme parks, and vibrant wildlife.</p>
+    </header>
+    <div class="container">
+        <section class="section">
+            <h2>Tourist Spots</h2>
+            <p>Florida offers endless adventures. Top spots include:</p>
+            <ul>
+                <li><strong>Walt Disney World</strong>: Magical theme parks in Orlando.</li>
+                <li><strong>Everglades National Park</strong>: A unique wetland ecosystem.</li>
+                <li><strong>Miami Beach</strong>: Sunny shores and Art Deco architecture.</li>
+            </ul>
+            <img src="pic/miami flori.jpg" alt="Miami Beach">
+        </section>
+        <div class="row">
+            <section class="section">
+                <h2>Culture and Foods</h2>
+                <p>Florida's blend of cultures creates delicious cuisine.</p>
+                <table>
+                    <tr><th>Food</th><th>Description</th></tr>
+                    <tr><td>Key Lime Pie</td><td>Tangy, creamy dessert from the Keys.</td></tr>
+                    <tr><td>Cuban Sandwiches</td><td>Pressed sandwiches with ham, pork, and pickles.</td></tr>
+                    <tr><td>Stone Crab Claws</td><td>Sweet, seasonal seafood delicacy.</td></tr>
+                </table>
+                <p>Explore Florida culture at <a href="https://www.visitflorida.com/" target="_blank">Visit Florida</a>.</p>
+            </section>
+            <section class="section">
+                <h2>Technology and Health</h2>
+                <p>Florida invests in space tech and coastal health.</p>
+                <ol>
+                    <li><strong>Space Coast</strong>: Home to Kennedy Space Center and NASA.</li>
+                    <li><strong>Health Focus</strong>: Research on aging and marine health.</li>
+                </ol>
+                <iframe width="560" height="415" src="https://www.youtube.com/embed/vAmmicLZ7r8?si=NbOQavOOi6C4kVUG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 Discover Florida. All rights reserved.
+    </footer>
+</body>
+</html>

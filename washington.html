@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Washington</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #b3bd8c;
+            margin: 0;
+            padding: 20px;
+            color: #1b3956;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3d5a80;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #0b2545;
+        }
+        .content {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 25px;
+        }
+        section {
+            background-color: #e2ebf0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px rgba(27, 57, 86, 0.15);
+            flex: 1;
+        }
+        h2 {
+            color: #0b2545;
+            border-bottom: 1px solid #3d5a80;
+            padding-bottom: 5px;
+        }
+        ul, ol {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #3d5a80;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #9cc4e4;
+            color: #0b2545;
+        }
+        a {
+            color: #0074d9;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+            display: block;
+        }
+        iframe {
+            max-width: 100%;
+            height: auto;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #3d5a80;
+            border-top: 1px solid #3d5a80;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Washington</h1>
+        <p>The Evergreen State: Rainforests, mountains, and coffee culture.</p>
+    </header>
+    <div class="content">
+        <section>
+            <h2>Tourist Spots</h2>
+            <p>Washington's natural beauty is unparalleled.</p>
+            <ul>
+                <li><strong>Mount Rainier</strong>: Majestic volcano and hiking trails.</li>
+                <li><strong>Space Needle</strong>: Futuristic landmark in Seattle.</li>
+                <li><strong>Olympic National Park</strong>: Diverse ecosystems from beaches to forests.</li>
+            </ul>
+            <img src="pic/wasi.jpg" alt="Mount Rainier National Park" style="margin: 0 auto; width: 660px;">
+        </section>
+        <div class="row">
+            <section>
+                <h2>Culture and Foods</h2>
+                <p>Washington's culture blends Pacific Northwest vibes with diverse influences.</p>
+                <table>
+                    <tr><th>Food</th><th>Description</th></tr>
+                    <tr><td>Coffee</td><td>World-famous Seattle coffee culture, home to Starbucks.</td></tr>
+                    <tr><td>Salmon</td><td>Fresh Pacific salmon, often grilled or smoked.</td></tr>
+                    <tr><td>Apple Pie</td><td>Classic dessert using Washington's abundant apples.</td></tr>
+                </table>
+                <p>Explore more at <a href="https://www.visitwashington.com/" target="_blank">Visit Washington</a>.</p>
+            </section>
+            <section>
+                <h2>Technology and Health</h2>
+                <p>Washington leads in aerospace and biotech innovation.</p>
+                <ol>
+                    <li><strong>Aerospace</strong>: Boeing's headquarters in Seattle.</li>
+                    <li><strong>Health</strong>: Biotech hubs in Seattle focusing on research and wellness.</li>
+                </ol>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/GFvQN5FJvU0?si=GDra6uS0tCcd1jHx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </section>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 Discover Washington. All rights reserved.
+    </footer>
+</body>
+</html>
